@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T13:40:11+00:00",
+  "stories": [
+    {
+      "id": "ae38d1fa0d961b8e",
+      "title": "Leading the energy transition: stereotypes, AI and what stays human",
+      "description": "This week, Women in Solar+ Europe (WiSEu) and Solar+ Leaders reflect on two workshops held in Madrid during Genera that examined how bias shapes everyday leadership decisions in the energy transition. The WiSEu breakfast workshop explored who gets heard in meetings, who receives credit for their work and who gets the chance to progress.",
+      "url": "https://www.pv-magazine.com/2026/11/28/leading-the-energy-transition-stereotypes-ai-and-what-stays-human",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-11-28T08:45:00+00:00"
+    },
+    {
+      "id": "a3fafc1529bcd5b3",
+      "title": "How cellular base stations may affect solar module performance",
+      "description": "Researchers in Burkina Faso have found that radio-frequency electromagnetic fields may alter the internal electrical parameters and power output of solar modules. Their outdoor experiments revealed nonlinear effects depending on field intensity and antenna radiation patterns.",
+      "url": "https://www.pv-magazine.com/2026/11/28/how-cellular-base-stations-may-affect-solar-module-performance",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-11-28T08:30:00+00:00"
+    },
+    {
+      "id": "9dc01b6ea2baec9b",
+      "title": "Etsy clarifies AI terms after seller backlash",
+      "description": "One veteran illustrator dismisses revisions as \"sugar coating.\"",
+      "url": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-11-25T17:12:57+00:00"
+    },
+    {
+      "id": "e03d97fc25a0e7e7",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "description": "Hey all!For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs!",
+      "url": "https://tinysfo.com/",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-11-28T20:19:37+00:00"
+    },
+    {
+      "id": "2af49dfd9704840b",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-11-28T20:45:00+00:00"
+    },
+    {
+      "id": "70f00a8c8e5d3890",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-11-28T22:28:01+00:00"
+    },
+    {
+      "id": "084cf0ac26b9ca20",
+      "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
+      "description": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
+      "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-11-27T00:58:49+00:00"
+    },
+    {
+      "id": "8d18e84e714c958d",
+      "title": "Independent shops pin hopes on Christmas events",
+      "description": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
+      "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-11-29T07:36:49+00:00"
+    },
+    {
+      "id": "ffa32598ef05b967",
+      "title": "Ice at Mars’ north pole is far cleaner than scientists thought",
+      "description": "The ice at Mars’ north pole contains far less dust than scientists previously believed, potentially revealing new clues about the planet’s ancient climate. Researchers discovered layers of relatively clean ice separated by dustier layers, with dust concentrations closer to 3% rather than 25% in exposed older ice.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-11-29T12:55:28+00:00"
+    },
+    {
+      "id": "9f7bc22ca50a5b77",
+      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+      "description": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-11-28T13:44:12+00:00"
+    },
+    {
+      "id": "4f726fee9f276896",
+      "title": "Germany’s solar generation tops 100 TWh in 2026",
+      "description": "PV systems in Germany have generated more than 100 TWh of electricity in 2026, nearly tripling output over the past decade, according to data from Fraunhofer ISE.",
+      "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-11-28T08:00:00+00:00"
+    },
+    {
+      "id": "0d8ae52d968ee722",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "description": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-11-29T13:37:04+00:00"
+    }
+  ]
+}
