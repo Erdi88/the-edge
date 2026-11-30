@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T15:57:21+00:00",
+  "stories": [
+    {
+      "id": "18ef6354e89cdda9",
+      "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
+      "description": "Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of storage duration and power equal to at least 20% of the awarded capacity.",
+      "url": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-11-30T13:00:00+00:00"
+    },
+    {
+      "id": "88b5ff38af77276e",
+      "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
+      "description": "The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power.",
+      "url": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-11-30T12:03:11+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "6e62ade8a830917d",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch.",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-11-30T13:00:00+00:00"
+    },
+    {
+      "id": "90afa130b1a563a0",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "description": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-11-30T14:40:03+00:00"
+    },
+    {
+      "id": "cba37385c6e5509a",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "description": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "id": "fabbce68713c826f",
+      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+      "description": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-11-30T15:30:00+00:00"
+    },
+    {
+      "id": "19ae9714de6e80f5",
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "description": "The move follows days of disruption to digital payments through banks and payment platforms.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Finance & Economics",
+      "published_at": "2026-11-30T12:45:13+00:00"
+    },
+    {
+      "id": "5c32b6e94fa6821f",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "description": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-11-30T06:07:45+00:00"
+    },
+    {
+      "id": "b7127b46993c3bb3",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "description": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-11-30T12:25:06+00:00"
+    },
+    {
+      "id": "59a9294f47a5ec2c",
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "description": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex life.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-11-30T02:03:01+00:00"
+    },
+    {
+      "id": "a259bd0d30e3e27d",
+      "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
+      "description": "Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects.",
+      "url": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-11-30T10:15:00+00:00"
+    },
+    {
+      "id": "65dc89df7966b153",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "description": "Open the original article for the full report.",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-11-30T14:23:06+00:00"
+    }
+  ]
+}
