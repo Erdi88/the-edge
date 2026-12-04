@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T05:27:09+00:00",
+  "stories": [
+    {
+      "id": "48f6d61d2ee22724",
+      "title": "Brazil solar market to contract 30% as battery storage grows 70%",
+      "description": "Brazil is forecast to add nearly 7 GW of solar capacity in 2027, while energy storage installations are expected to reach 3.8 GW cumulatively, according to the Brazilian Photovoltaic Solar Energy Association (Absolar).",
+      "url": "https://www.pv-magazine.com/2026/12/03/brazil-solar-market-to-contract-30-as-battery-storage-grows-70",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-03T15:45:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "e93352f66d42f0f9",
+      "title": "Hithium presents energy storage solutions for AIDC and other markets at RE+ 26",
+      "description": "In an interview at RE+ 26, HiTHIUM Product Manager Zetian Xu said that while sodium-ion battery technology will play an important role as the energy storage market grows, it will not replace lithium-ion technology. The company presented its energy storage solutions at the trade show, which was held in Las Vegas, Nevada.",
+      "url": "https://www.pv-magazine.com/2026/12/03/hithium-presents-energy-storage-solutions-for-aidc-and-other-markets-at-re-26",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-03T10:00:00+00:00"
+    },
+    {
+      "id": "975ea570db17371e",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "description": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-03T19:50:34+00:00"
+    },
+    {
+      "id": "ed17d2f068dc5f03",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-02T13:10:00+00:00"
+    },
+    {
+      "id": "651af21b5cfa3cab",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-04T00:38:56+00:00"
+    },
+    {
+      "id": "59ee3950ad242807",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-03T23:49:46+00:00"
+    },
+    {
+      "id": "1fc9d902cc71bf03",
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "description": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-02T22:37:03+00:00"
+    },
+    {
+      "id": "07acc67ccdb246e9",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-04T01:51:56+00:00"
+    },
+    {
+      "id": "afc17bb9a0c6ec69",
+      "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+      "description": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-03T10:12:00+00:00"
+    },
+    {
+      "id": "94ceea04ca2f7907",
+      "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+      "description": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-02T11:57:59+00:00"
+    },
+    {
+      "id": "ebecdbb2c3610507",
+      "title": "Floating solar could generate 6% more power in Central and South America",
+      "description": "A study of floating PV projects in Nicaragua, Honduras and Guyana finds that they could produce 5.6% to 6% more electricity than comparable land-based systems, with hydropower integration reducing investment costs in the Honduran case.",
+      "url": "https://www.pv-magazine.com/2026/12/03/floating-solar-could-generate-6-more-power-in-central-and-south-america",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-03T12:15:00+00:00"
+    },
+    {
+      "id": "c16eeda0ca66cec8",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-03T16:27:49+00:00"
+    }
+  ]
+}
