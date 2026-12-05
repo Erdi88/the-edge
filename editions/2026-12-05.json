@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T13:36:57+00:00",
+  "stories": [
+    {
+      "id": "0a4bc1b48eaa8930",
+      "title": "South Korea to fund grid storage and solar in 2027 climate budget",
+      "description": "The South Korean energy ministry says it will spend 15.8% more next year, with new money for transmission-side batteries, virtual transmission lines, factory-roof solar and 1,500 community solar villages.",
+      "url": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-04T13:45:00+00:00"
+    },
+    {
+      "id": "31d18cc4c863b4f7",
+      "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+      "description": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes.",
+      "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-05T09:00:00+00:00"
+    },
+    {
+      "id": "3b443485d171c2b9",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "description": "https://github.com/openai/math/tree/main/preprints/Exotic-fo...",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-05T01:56:13+00:00"
+    },
+    {
+      "id": "c04877f669cfdb49",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-04T22:52:03+00:00"
+    },
+    {
+      "id": "d60c96e50bc49186",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-05T00:14:47+00:00"
+    },
+    {
+      "id": "a8550e15e7574163",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-04T20:51:06+00:00"
+    },
+    {
+      "id": "4e61f0147b23a2a0",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-04T21:14:42+00:00"
+    },
+    {
+      "id": "201b02b6042d536e",
+      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+      "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-04T12:17:21+00:00"
+    },
+    {
+      "id": "78b24bd6fa2cc5f3",
+      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+      "description": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to clean energy.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-04T23:09:11+00:00"
+    },
+    {
+      "id": "a32a8abcf77a8025",
+      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "description": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-03T14:58:39+00:00"
+    },
+    {
+      "id": "eebd0e8d1cd20dfd",
+      "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+      "description": "The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes. The measure could affect 225,000 PV installations, including residential systems, with renewable energy associations warning of bankruptcies and higher financing costs.",
+      "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "a3bdda827fa2cc40",
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "description": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-02T03:25:23+00:00"
+    }
+  ]
+}
