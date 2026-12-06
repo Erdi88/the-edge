@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T13:49:22+00:00",
+  "stories": [
+    {
+      "id": "b770b65942818e73",
+      "title": "Emerging solar markets are being built from the rooftop down",
+      "description": "In its latest column for pv magazine, Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics.",
+      "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-05T07:00:00+00:00"
+    },
+    {
+      "id": "6af036ec18210584",
+      "title": "New platform to predict prices and optimize BESS systems",
+      "description": "New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and renewable generation.",
+      "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-05T06:00:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "4dc1b7a8c0508de0",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "https://openai.com/index/joint-statement-recent-advances-cry...",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-05T17:22:31+00:00"
+    },
+    {
+      "id": "7cb44635017aadfd",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-04T19:48:39+00:00"
+    },
+    {
+      "id": "ae5d33c4c7004819",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "description": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-04T14:14:01+00:00"
+    },
+    {
+      "id": "db164f27165d3f6f",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-05T01:29:08+00:00"
+    },
+    {
+      "id": "24b1467680a609e6",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "description": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-06T00:57:49+00:00"
+    },
+    {
+      "id": "97bb51707a3fd383",
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "description": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-06T00:04:01+00:00"
+    },
+    {
+      "id": "6e495723510da6fa",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "description": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-06T07:34:35+00:00"
+    },
+    {
+      "id": "b2e3071b2eafca81",
+      "title": "Two quantum clues could crack the mystery of high-temperature superconductivity",
+      "description": "Chinese scientists have uncovered two critical clues that could help solve the decades-old mystery of high-temperature superconductivity. Studying nickel-based materials, researchers discovered a distinctive superconducting energy gap and evidence of interactions that may explain how electrons pair together.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075038.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-06T06:39:56+00:00"
+    },
+    {
+      "id": "0ac3bd809a7f31de",
+      "title": "Statnett planlegger en ny strømforbindelse gjennom Gudbrandsdalen",
+      "description": "Statnett har i dag sendt melding om en ny kraftledning og tre nye stasjoner mellom Vågåmo og Lillehammer til Norges vassdrags- og energidirektorat.",
+      "url": "https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/statnett-planlegger-en-ny-stromforbindelse-gjennom-gudbrandsdalen",
+      "source": "Statnett",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-03T08:25:09+00:00"
+    },
+    {
+      "id": "4c6ddfd85efd5631",
+      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "description": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the meaning behind its code.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-05T16:49:51+00:00"
+    }
+  ]
+}
