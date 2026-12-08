@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T15:46:31+00:00",
+  "stories": [
+    {
+      "id": "6147e867970db0f9",
+      "title": "Chile to combine solar, batteries, green hydrogen for data center backup",
+      "description": "German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power.",
+      "url": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-08T11:30:00+00:00"
+    },
+    {
+      "id": "60663e9ceea9bdc8",
+      "title": "Algeria’s Sonelgaz tenders for 300 MW of battery storage at solar plants",
+      "description": "Algerian state-owned utility Sonelgaz has launched a tender for 300 MW of battery storage at three existing solar plants in El Oued, M’Ghaïer and Biskra, Algeria.",
+      "url": "https://www.pv-magazine.com/2026/12/08/algerias-sonelgaz-tenders-for-300-mw-of-battery-storage-at-solar-plants",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-08T12:15:00+00:00"
+    },
+    {
+      "id": "7bfba7bf81df7b96",
+      "title": "The EV market isn't getting a fair shake in America",
+      "description": "Shifting policies and shrinking choices make it harder to measure Americans' EV demand.",
+      "url": "https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-08T15:00:12+00:00"
+    },
+    {
+      "id": "56c3b167e40f6f7f",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-08T13:10:00+00:00"
+    },
+    {
+      "id": "7d54199e0085df0e",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
+      "source": "TechCrunch",
+      "category": "Opportunities",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "original_category": "Business & Startups"
+    },
+    {
+      "id": "d972735f5e6af348",
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "description": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-07T18:37:57+00:00"
+    },
+    {
+      "id": "46a3e596920cde11",
+      "title": "India to release bulk whisky held in trade tariff row",
+      "description": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-08T11:13:22+00:00"
+    },
+    {
+      "id": "8e959b660b7ea589",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "description": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-08T15:28:08+00:00"
+    },
+    {
+      "id": "4cb700548294b689",
+      "title": "Astronomers are running out of time to study a bizarre giant planet",
+      "description": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around 2033 to observe its transits.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-06T21:13:51+00:00"
+    },
+    {
+      "id": "f3dfb9390ce33cf4",
+      "title": "An extinct human species survived where scientists thought it couldn’t",
+      "description": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably adaptable, highly mobile, and survived in southern China far longer than previously believed.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-04T23:23:46+00:00"
+    },
+    {
+      "id": "287c0d61ece09708",
+      "title": "What it takes to build bankable solar-plus-storage projects in Europe",
+      "description": "Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets.",
+      "url": "https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-08T10:30:00+00:00"
+    },
+    {
+      "id": "1ec91467bd39a6b5",
+      "title": "The Sun contains 55% more silver than we thought, solving a cosmic mystery",
+      "description": "The Sun is surprisingly rich in silver, containing 55% more than scientists previously estimated. The discovery solves a decades-old cosmic puzzle and could help reveal how precious elements are created and distributed throughout our galaxy.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080905.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-08T12:19:50+00:00"
+    }
+  ]
+}
