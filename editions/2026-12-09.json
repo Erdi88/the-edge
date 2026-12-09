@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T18:13:01+00:00",
+  "stories": [
+    {
+      "id": "1856abc8e4a56eb4",
+      "title": "Peru unveils $11.1 billion power and grid investment pipeline",
+      "description": "Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies.",
+      "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-09T12:27:16+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "a284f7b1f5f6d79f",
+      "title": "Work underway on 262 MW solar-plus-storage project in Romania",
+      "description": "Eurowind Energy and Enevo have started construction of a 262 MW solar project to be paired with a 110 MW/440 MWh battery energy storage system in southern Romania.",
+      "url": "https://www.pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-09T11:57:39+00:00"
+    },
+    {
+      "id": "6d2fb7b49fb16a6c",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "description": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-08T19:53:50+00:00"
+    },
+    {
+      "id": "c5d2b7d69242908a",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-08T19:44:47+00:00"
+    },
+    {
+      "id": "51b09aa52f2b38ee",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-09T17:00:00+00:00"
+    },
+    {
+      "id": "c061b1e6acb68ebf",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "description": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-09T16:44:28+00:00"
+    },
+    {
+      "id": "6863c154b711d5f5",
+      "title": "'Oil costs are so high I boil a kettle to wash up'",
+      "description": "With oil prices high, resident and businesses are having to find new ways to save money.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-09T06:38:04+00:00"
+    },
+    {
+      "id": "099188dc1b6a7766",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-09T17:57:17+00:00"
+    },
+    {
+      "id": "ab7ed530c897d3b8",
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "description": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols.",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "id": "8540b1229c5fca82",
+      "title": "Can Generative AI Automate Data Extraction for Meta-Analysis? A Case Study on Intercropping Research",
+      "description": "arXiv:2609.35089v3 Announce Type: replace Abstract: Meta-analysis is the synthesis of information from multiple sources to arrive at an overarching conclusion. There is a large need for meta-analysis in agricultural research to synthesize what is known and analyze overarching patterns.",
+      "url": "https://arxiv.org/abs/2609.35089",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-09T05:00:00+00:00"
+    },
+    {
+      "id": "7429de6ceee27983",
+      "title": "Germany expects renewables to supply 59% of electricity in 2026",
+      "description": "The German government forecasts 314.5 TWh of renewable electricity generation in 2026, up 7.9% year over year, with solar power output expected to reach 105.6 TWh and photovoltaic installations to add 18.5 GW.",
+      "url": "https://www.pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-09T15:00:00+00:00"
+    },
+    {
+      "id": "1a2a92bcd878a157",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "description": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-08T22:54:27+00:00"
+    }
+  ]
+}
