@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T20:00:07+00:00",
+  "stories": [
+    {
+      "id": "224959ac51cb774d",
+      "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
+      "description": "Rystad Energy says it expects 159 GW of new battery storage and 462 GW of solar capacity additions worldwide in 2027, while rising battery penetration reshapes electricity price patterns and data centers drive two-thirds of new US power demand.",
+      "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-10T16:15:00+00:00"
+    },
+    {
+      "id": "91a7553c58c5595b",
+      "title": "German study puts co-located battery revenues within 4% of standalone",
+      "description": "German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time generation data helping improve returns.",
+      "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-10T10:15:00+00:00"
+    },
+    {
+      "id": "66e3763e1e9c90cb",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world.",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-08T17:00:00+00:00"
+    },
+    {
+      "id": "a4ab80caa1af117a",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "description": "Panos Panay hints at smart glasses and various form factors.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-10T19:48:22+00:00"
+    },
+    {
+      "id": "f48466bfe411d04b",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+      "source": "TechCrunch",
+      "category": "Opportunities",
+      "published_at": "2026-12-09T22:26:39+00:00",
+      "original_category": "Business & Startups"
+    },
+    {
+      "id": "98e9787837f4dbf7",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-09T22:19:32+00:00"
+    },
+    {
+      "id": "6c82dcd614ef4a94",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "description": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-09T19:12:42+00:00"
+    },
+    {
+      "id": "12667a7f88fae0aa",
+      "title": "Gatwick Airport announces £7bn investment",
+      "description": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-10T14:54:14+00:00"
+    },
+    {
+      "id": "0f8492d4c66f4bbf",
+      "title": "On the science of autonomous research and discovery I",
+      "description": "arXiv:2612.15488v1 Announce Type: new Abstract: We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup.",
+      "url": "https://arxiv.org/abs/2612.15488",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-10T05:00:00+00:00"
+    },
+    {
+      "id": "be30568c58f4ff57",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "description": "arXiv:2612.15445v1 Announce Type: new Abstract: Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment.",
+      "url": "https://arxiv.org/abs/2612.15445",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-10T05:00:00+00:00"
+    },
+    {
+      "id": "df875b4411e9d08f",
+      "title": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
+      "description": "The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system.",
+      "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-10T15:21:52+00:00"
+    },
+    {
+      "id": "274159e1dd30b1f1",
+      "title": "Bridging Representation and Optimization in Physics-Informed Neural Networks via Spectrum-Aware Feasible Manifold Learning",
+      "description": "arXiv:2612.14753v1 Announce Type: cross Abstract: Physics-Informed Neural Networks (PINNs) have achieved remarkable progress in solving partial differential equations (PDEs).",
+      "url": "https://arxiv.org/abs/2612.14753",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-10T05:00:00+00:00"
+    }
+  ]
+}
