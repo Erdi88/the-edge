@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T21:12:39+00:00",
+  "stories": [
+    {
+      "id": "cd1c1d3bfaa02094",
+      "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
+      "description": "Sri Lanka's government says a bid in its second battery tender came in about 11% below the first round's selected price, as it plans to expand grid-connected storage from 160 MW to 1,245 MW by 2029.",
+      "url": "https://www.pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-11T13:45:00+00:00"
+    },
+    {
+      "id": "8a6b774225155a0c",
+      "title": "UrbanChain signs 200 GWh PPA for UK solar and wind",
+      "description": "Energy supplier inks five-year power purchase agreement (PPA) with Dankse Commodities following a tender by Renewabl. The tender called for a winter shaped profile to more closely match generation to offtaker requirements.",
+      "url": "https://www.pv-magazine.com/2026/12/11/urbanchain-signs-200-gwh-ppa-for-uk-solar-and-wind",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-11T10:30:00+00:00"
+    },
+    {
+      "id": "36783ab9b79504ea",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "description": "Voyager 1 is now more than one light-day from Earth.",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-11T20:07:30+00:00"
+    },
+    {
+      "id": "31ef69aabf5a8279",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "description": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-11T19:25:36+00:00"
+    },
+    {
+      "id": "e07f65f3a4356402",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "description": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+      "source": "TechCrunch",
+      "category": "Opportunities",
+      "published_at": "2026-12-11T16:10:27+00:00",
+      "original_category": "Business & Startups"
+    },
+    {
+      "id": "5b5227d7a2ca7fc5",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "description": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-10T23:08:36+00:00"
+    },
+    {
+      "id": "dfedc909c9b74238",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-11T13:53:36+00:00"
+    },
+    {
+      "id": "0ce2ec645c041ea8",
+      "title": "UK economy stalls in October but overall growth robust",
+      "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-11T10:07:51+00:00"
+    },
+    {
+      "id": "e55b6bb63ad725b0",
+      "title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge",
+      "description": "arXiv:2612.15914v1 Announce Type: cross Abstract: Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized.",
+      "url": "https://arxiv.org/abs/2612.15914",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-11T05:00:00+00:00"
+    },
+    {
+      "id": "2b8bcd59f5266a9b",
+      "title": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+      "description": "arXiv:2612.15966v1 Announce Type: cross Abstract: Surrogate-based benchmarking replaces expensive function evaluations in black-box optimization (BBO) with a cheap regression model fit to logged data. But conclusions drawn on the surrogate are useful only if they transfer to the objective it replaces.",
+      "url": "https://arxiv.org/abs/2612.15966",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-11T05:00:00+00:00"
+    },
+    {
+      "id": "82bc4f53ce98b9bd",
+      "title": "EU cross-border tender backs eight solar projects in Finland, Bulgaria",
+      "description": "The third round of the EU’s cross-border renewable energy program is investing €31.2 million ($33.8 million) across seven solar projects in Finland and one solar-plus-storage project in Bulgaria with a combined PV capacity of 500 MW.",
+      "url": "https://www.pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-11T13:00:00+00:00"
+    },
+    {
+      "id": "6619d8c63c51067d",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "description": "arXiv:2612.17322v1 Announce Type: cross Abstract: We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another.",
+      "url": "https://arxiv.org/abs/2612.17322",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-11T05:00:00+00:00"
+    }
+  ]
+}
