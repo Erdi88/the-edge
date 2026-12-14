@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T21:22:56+00:00",
+  "stories": [
+    {
+      "id": "10cc7af0dceeadd8",
+      "title": "US government opens tariff probes into imported batteries, energy storage systems",
+      "description": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027.",
+      "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-14T12:10:03+00:00"
+    },
+    {
+      "id": "f4630868596e4304",
+      "title": "Greenko begins construction of 1.6 GW pumped storage project in India",
+      "description": "The 1.6 GW closed-loop pumped storage project, integrated with 1,000 MW of solar and 400 MW of wind power capacity, is targeted for commissioning in 2028.",
+      "url": "https://www.pv-magazine.com/2026/12/14/greenko-begins-construction-of-its-1-6-gw-pumped-storage-project-in-karnataka",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-14T11:59:29+00:00"
+    },
+    {
+      "id": "fa0d3ef09ce9df11",
+      "title": "The AI clone economy",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey.",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-14T18:07:49+00:00"
+    },
+    {
+      "id": "6c2e4ad3655e2c29",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "description": "Open the original article for the full report.",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-14T17:25:06+00:00"
+    },
+    {
+      "id": "67b24b2fe5579890",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "description": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "source": "TechCrunch",
+      "category": "Opportunities",
+      "published_at": "2026-12-14T19:20:57+00:00",
+      "original_category": "Business & Startups"
+    },
+    {
+      "id": "3d2aa9220e1a9c06",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "description": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-14T20:41:52+00:00"
+    },
+    {
+      "id": "2bb322f8e9f635c7",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "description": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-14T17:52:09+00:00"
+    },
+    {
+      "id": "fa60f9f4f9c1f184",
+      "title": "Trade wars, real wars and the economics of the G20",
+      "description": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-14T15:44:55+00:00"
+    },
+    {
+      "id": "0a34781ae8f17707",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "description": "arXiv:2612.18501v1 Announce Type: new Abstract: Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown.",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-14T05:00:00+00:00"
+    },
+    {
+      "id": "bfe52a7ce5326a41",
+      "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+      "description": "arXiv:2612.17841v1 Announce Type: cross Abstract: Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized.",
+      "url": "https://arxiv.org/abs/2612.17841",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-14T05:00:00+00:00"
+    },
+    {
+      "id": "1386fabdb5145c10",
+      "title": "South Korean grid operator tests remote voltage control on solar plant",
+      "description": "Korea Power Exchange (KPX) says it remotely controlled reactive power, power factor and voltage at a 49.8 MW solar plant, and plans to expand such testing to inverter-based plants from 2027.",
+      "url": "https://www.pv-magazine.com/2026/12/14/south-korean-grid-operator-tests-remote-voltage-control-on-solar-plant",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-14T10:15:00+00:00"
+    },
+    {
+      "id": "1254aa1feb5ed438",
+      "title": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
+      "description": "arXiv:2612.17801v1 Announce Type: new Abstract: As AI systems progress from solving researcher-specified problems toward autonomous scientific inquiry, a fundamental challenge emerges: what should an AI scientist choose to work on?",
+      "url": "https://arxiv.org/abs/2612.17801",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-14T05:00:00+00:00"
+    }
+  ]
+}
