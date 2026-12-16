@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T15:32:53+00:00",
+  "stories": [
+    {
+      "id": "5774a88b5ed2477a",
+      "title": "Moldova fast tracks grid connections for solar-plus-storage projects",
+      "description": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage.",
+      "url": "https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-16T11:23:58+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "7a61f7cd78e8f369",
+      "title": "India tenders 1.5 GW of pumped storage and 1.2 GW of solar-plus-storage",
+      "description": "India's Solar Energy Corp. (SECI) has launched two tenders for 12 GWh of pumped storage and 4.8 GWh of battery storage, including a 1.2 GW solar-plus-storage project in the high-altitude Himalayan region.",
+      "url": "https://www.pv-magazine.com/2026/12/16/seci-tenders-1-5-gw-of-pumped-storage-and-1-2-gw-of-solar-plus-storage-in-india",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-16T12:31:00+00:00"
+    },
+    {
+      "id": "076c75a52d82ae1f",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-15T13:10:00+00:00"
+    },
+    {
+      "id": "47d388dc203a7173",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-15T08:24:23+00:00"
+    },
+    {
+      "id": "b4630c6f8c34f2dd",
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "description": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-15T16:07:47+00:00"
+    },
+    {
+      "id": "bfbc5c1772e9b705",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "description": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-16T06:45:18+00:00"
+    },
+    {
+      "id": "4a816152430d7747",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-15T04:05:57+00:00"
+    },
+    {
+      "id": "d2a0f8f878a5fa2a",
+      "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+      "description": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+      "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-16T12:59:23+00:00"
+    },
+    {
+      "id": "0c5b9f5a949bb208",
+      "title": "An AI scientist for verifiable wireless communications research",
+      "description": "arXiv:2612.23943v1 Announce Type: new Abstract: Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results.",
+      "url": "https://arxiv.org/abs/2612.23943",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-16T05:00:00+00:00"
+    },
+    {
+      "id": "39931d28742eaf53",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "description": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-16T12:38:32+00:00"
+    },
+    {
+      "id": "dd2a02b3e901b6b0",
+      "title": "Ukraine, Hungary introduce cross-border electricity auctions",
+      "description": "The auctions allow market participants to secure hourly cross-border transmission rights between Ukraine and Hungary. They follow equivalent auctions between Ukraine and Slovakia that commenced last month.",
+      "url": "https://www.pv-magazine.com/2026/12/16/ukraine-hungary-introduce-cross-border-electricity-auctions",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-16T13:18:53+00:00"
+    },
+    {
+      "id": "a89db8f6c16f0d6a",
+      "title": "Making data security an advantage in the AI era",
+      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data.",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-16T13:00:00+00:00"
+    }
+  ]
+}
