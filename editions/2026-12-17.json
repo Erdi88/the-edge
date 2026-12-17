@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T11:10:19+00:00",
+  "stories": [
+    {
+      "id": "c671d5747fcd3e2c",
+      "title": "Japanese utility enters battery retrofit market for curtailed solar",
+      "description": "Kyushu Electric Power says it will help solar plant owners on feed-in tariffs (FIT) to switch to Japan's feed-in premium (FIP) scheme and add batteries. It is entering a market that independent developers have been building as regional curtailment rises.",
+      "url": "https://www.pv-magazine.com/2026/12/17/japanese-utility-enters-battery-retrofit-market-for-curtailed-solar",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-17T08:00:00+00:00"
+    },
+    {
+      "id": "5d348c48aa2a3253",
+      "title": "German energy transition monitor downgrades renewable power, grid outlook",
+      "description": "Germany's monitoring commission warns that shortages of grid connections, uncertainty over future dispatchable power capacity and stalled hydrogen development threaten the country's energy transition goals.",
+      "url": "https://www.pv-magazine.com/2026/12/17/german-energy-transition-monitor-downgrades-renewable-power-grid-outlook",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-17T07:30:00+00:00"
+    },
+    {
+      "id": "da82f599e542f574",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-17T09:40:09+00:00"
+    },
+    {
+      "id": "3d390c18efc3bce3",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "description": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached?",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-17T09:18:12+00:00"
+    },
+    {
+      "id": "0089c32502ed78a0",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+      "source": "TechCrunch",
+      "category": "Opportunities",
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "original_category": "Business & Startups"
+    },
+    {
+      "id": "c98840d649ee9ede",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-17T04:53:24+00:00"
+    },
+    {
+      "id": "d0ecc2c8f228fc2d",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "description": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-17T06:22:05+00:00"
+    },
+    {
+      "id": "96b234724532d0e4",
+      "title": "Rising food prices deepen pressure on families",
+      "description": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+      "url": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-17T06:15:52+00:00"
+    },
+    {
+      "id": "e3bea9e2d192e3eb",
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "description": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination.",
+      "url": "https://arxiv.org/abs/2612.25399",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-17T05:00:00+00:00"
+    },
+    {
+      "id": "f71038c5f1c48e0d",
+      "title": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
+      "description": "arXiv:2612.25370v1 Announce Type: cross Abstract: Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth. A model of their outputs must capture their shared behavior and quantify the uncertainty arising from their differences.",
+      "url": "https://arxiv.org/abs/2612.25370",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-17T05:00:00+00:00"
+    },
+    {
+      "id": "795b72dbe2a381cf",
+      "title": "Regulator tightens Brazil distributed solar rules and battery exports",
+      "description": "Brazil's electricity regulator has set a June 2027 deadline for regularizing unauthorized expansions of distributed generation systems, while restricting the export of grid-charged battery energy and introducing new grid transparency requirements.",
+      "url": "https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-17T08:45:00+00:00"
+    },
+    {
+      "id": "9cbad149856e8b48",
+      "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+      "description": "arXiv:2612.27063v1 Announce Type: cross Abstract: In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance.",
+      "url": "https://arxiv.org/abs/2612.27063",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-17T05:00:00+00:00"
+    }
+  ]
+}
