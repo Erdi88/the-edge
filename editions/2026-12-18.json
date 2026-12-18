@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T10:43:08+00:00",
+  "stories": [
+    {
+      "id": "92af998862bb71a7",
+      "title": "Australian clean energy finance agency commits AUD 670 million to renewables",
+      "description": "Australia's Clean Energy Finance Corp. (CEFC) committed AUD 670 million ($433 million) to utility-scale renewable energy projects in the first half of fiscal 2027, including solar-plus-storage developments and standalone battery energy storage systems (BESS).",
+      "url": "https://www.pv-magazine.com/2026/12/18/australian-clean-energy-finance-agency-commits-aud-670-million-to-renewables",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-18T08:00:00+00:00"
+    },
+    {
+      "id": "4170eff5b14159b3",
+      "title": "Statkraft approves 400 MW/1.6 GWh battery in Chile",
+      "description": "Norwegian energy company Statkraft has approved a $300 million investment in a 400 MW/1.6 GWh battery energy storage system (BESS) paired with 116 MW of solar PV in Chile's Antofagasta region, with commercial operations scheduled for 2029.",
+      "url": "https://www.pv-magazine.com/2026/12/18/statkraft-approves-400-mw-1-6-gwh-battery-in-chile",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-18T07:30:00+00:00"
+    },
+    {
+      "id": "183fa43b1706c97e",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "description": "Experts explain why open models don’t work quite like open source software.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-17T12:00:05+00:00"
+    },
+    {
+      "id": "c82d37e8426a35b4",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "description": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-17T19:18:22+00:00"
+    },
+    {
+      "id": "5ec085498076502e",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "2a479877d2b07d12",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-18T01:32:25+00:00"
+    },
+    {
+      "id": "4f21fcb6ccbf1a8d",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "description": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-17T15:34:08+00:00"
+    },
+    {
+      "id": "ceeb92ba7d29ac12",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "description": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-17T00:01:02+00:00"
+    },
+    {
+      "id": "ea5d5816d5140070",
+      "title": "An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation",
+      "description": "arXiv:2612.28889v1 Announce Type: new Abstract: Generative artificial intelligence (GenAI) offers opportunities to support educators in developing digital teaching materials, but converting handwritten mathematical notes into lecture presentations requires human review.",
+      "url": "https://arxiv.org/abs/2612.28889",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "id": "de525e158cc12556",
+      "title": "Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists",
+      "description": "Open the original article for the full report.",
+      "url": "https://arxiv.org/abs/2607.11079",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "id": "95e0c0b90a2e6933",
+      "title": "Ampyr Distributed Energy acquires controlling stake in Ortus Energy Ireland",
+      "description": "Ampyr Distributed Energy plans to establish a dedicated Irish business for funded power purchase agreements using Ortus’ knowledge of the Irish C&I market.",
+      "url": "https://www.pv-magazine.com/2026/12/18/ampyr-distributed-energy-acquires-controlling-stake-in-ortus-energy-ireland",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-18T10:36:35+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "03c100cebf0a071c",
+      "title": "Developing a CO$_2$ Storage Study with a Simulation Agent: A Worked Investigation Based on SPE11",
+      "description": "arXiv:2612.28434v1 Announce Type: cross Abstract: A computational storage study requires more than an executable flow model. Researchers must decide which assumptions to investigate, organize comparisons, check numerical effects, and revise the questions as results emerge.",
+      "url": "https://arxiv.org/abs/2612.28434",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-18T05:00:00+00:00"
+    }
+  ]
+}
