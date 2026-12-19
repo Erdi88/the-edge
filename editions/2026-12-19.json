@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T10:14:23+00:00",
+  "stories": [
+    {
+      "id": "fd6e8f977319d8e7",
+      "title": "Storage takes center stage in Italy",
+      "description": "Italy’s day-ahead market recorded negative electricity prices in some zones for the first time on Oct. 14, 2026, marking a milestone for a country that – unlike other European markets – had not previously experienced negative prices at the national level, partly due to its slower pace of renewable energy deployment.",
+      "url": "https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-19T05:00:00+00:00"
+    },
+    {
+      "id": "eb70a211108424ee",
+      "title": "U.S. energy storage deploys record 6.7 GW in Q3, outlook tops 231 GW by 2031",
+      "description": "U.S. energy storage installations reached a quarterly record of 6.7 GW (16.2 GWh) in Q3 2026, driven by data center storage and utility-scale deployments, while Wood Mackenzie and the American Clean Power Association project cumulative capacity will exceed 231 GW (787 GWh) by 2031.",
+      "url": "https://www.pv-magazine.com/2026/12/19/u-s-energy-storage-deploys-record-6-7-gw-in-q3-outlook-tops-231-gw-by-2031",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-19T09:30:00+00:00"
+    },
+    {
+      "id": "5798a41b9f248c40",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "description": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi).ML News (https://mlnews.fyi/) is for ML.",
+      "url": "https://mlnews.fyi/",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-19T07:25:36+00:00"
+    },
+    {
+      "id": "1747bbfdb23865a8",
+      "title": "Ask HN: How can one help improve open models?",
+      "description": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-19T03:07:18+00:00"
+    },
+    {
+      "id": "4f5141162926b656",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "source": "TechCrunch",
+      "category": "Opportunities",
+      "published_at": "2026-12-18T22:19:44+00:00",
+      "original_category": "Business & Startups"
+    },
+    {
+      "id": "fa60cc525b0186ad",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-18T20:48:26+00:00"
+    },
+    {
+      "id": "bd9ab6075ca301a7",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-16T09:11:30+00:00"
+    },
+    {
+      "id": "3fc0749a122bb737",
+      "title": "Gas bills to rise by £237 a year from January",
+      "description": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-18T21:26:25+00:00"
+    },
+    {
+      "id": "22d3775ec5201e15",
+      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+      "description": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-16T11:12:40+00:00"
+    },
+    {
+      "id": "b644b2976d6b51f6",
+      "title": "Scientists discover the brain’s secret weapon against cancer",
+      "description": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-16T03:15:28+00:00"
+    },
+    {
+      "id": "5d3c9cd94cd91fc1",
+      "title": "German Bundesrat approves 2027 renewables law and grid package",
+      "description": "Germany's Bundesrat has approved the 2027 Renewable Energy Sources Act (EEG) and a separate grid connection package without seeking further mediation, clearing the way for both laws to take effect. Key provisions of the renewables law still require state aid approval from the European Commission.",
+      "url": "https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-18T15:27:16+00:00"
+    },
+    {
+      "id": "79a3295e29d2d023",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "description": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-18T23:23:02+00:00"
+    }
+  ]
+}
