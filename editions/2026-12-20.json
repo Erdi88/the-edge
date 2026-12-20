@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T10:18:38+00:00",
+  "stories": [
+    {
+      "id": "097c0aee3b00971c",
+      "title": "Celloraa Energy plans $325 million solar manufacturing investment in India",
+      "description": "Celloraa Energy plans to invest more than $325 million in solar cell, ingot and wafer manufacturing in Gujarat. Its 1.2 GW TOPCon solar cell facility in Surat is expected to be commissioned by the end of 2027.",
+      "url": "https://www.pv-magazine.com/2026/12/19/celloraa-energy-commits-inr-3000-crore-to-solar-manufacturing-in-gujarat",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-19T06:30:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "5f6089bdfd33b5d9",
+      "title": "New metric assesses pole-mounted solar performance based on footprint",
+      "description": "Researchers have developed a performance metric that evaluates pole-mounted PV systems based on energy yield per unit of horizontal footprint rather than installed capacity. Testing across five configurations revealed that vertical PV tubes performed best under the new metric, despite recording the lowest yield per rated watt.",
+      "url": "https://www.pv-magazine.com/2026/12/19/new-metric-assesses-pole-mounted-solar-performance-based-on-footprint",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-19T09:28:00+00:00"
+    },
+    {
+      "id": "74ceec1c306f237a",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "description": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount.",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-19T18:29:30+00:00"
+    },
+    {
+      "id": "efedc35c3ef552af",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "description": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-19T12:15:32+00:00"
+    },
+    {
+      "id": "1b4a1f6b47e4e7e4",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-17T20:58:38+00:00"
+    },
+    {
+      "id": "bddf97344797569b",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-18T22:30:13+00:00"
+    },
+    {
+      "id": "e9c6f19d43f3c999",
+      "title": "The food banks relieving Christmas anxiety",
+      "description": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-20T06:47:12+00:00"
+    },
+    {
+      "id": "16b8e88af6ccf38c",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-18T12:20:42+00:00"
+    },
+    {
+      "id": "746304958b930b50",
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "description": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-18T10:47:39+00:00"
+    },
+    {
+      "id": "b279562453baf266",
+      "title": "Scientists discover a hidden threat to the Arctic’s elusive narwhals",
+      "description": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-18T02:54:17+00:00"
+    },
+    {
+      "id": "cd125de2937da482",
+      "title": "France-Ireland electricity interconnector retains late 2028 delivery target, after EU grant action",
+      "description": "The European Union has extended its grant action period supporting the Celtic Interconnector electricity cable until September 2029, French and Irish grid operators confirmed.",
+      "url": "https://www.pv-magazine.com/2026/12/18/france-ireland-electricity-interconnector-retains-late-2028-delivery-target-after-eu-grant-action",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-18T16:40:36+00:00"
+    },
+    {
+      "id": "6dbaaf2820c5bc2b",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "description": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-18T16:33:45+00:00"
+    }
+  ]
+}
