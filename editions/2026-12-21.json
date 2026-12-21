@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T12:09:48+00:00",
+  "stories": [
+    {
+      "id": "a861b4fe2a07b052",
+      "title": "AI data centers to drive new global storage demand in 2035",
+      "description": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. As AI computing capacity expands rapidly, a new source of demand is emerging: AI data centers.",
+      "url": "https://www.pv-magazine.com/2026/12/21/ai-data-centers-to-drive-new-global-storage-demand-in-2035",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-21T11:15:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "11fdf18fe0c57475",
+      "title": "Sonnedix to supply Bondalti from Iberian solar and storage portfolio",
+      "description": "Sonnedix says it will supply 1.02 TWh of renewable electricity over 10 years to chemical group Bondalti's sites in Portugal and Spain, drawing on its Iberian solar and storage portfolio to match the company's consumption profile.",
+      "url": "https://www.pv-magazine.com/2026/12/21/sonnedix-to-supply-bondalti-from-iberian-solar-and-storage-portfolio",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-21T09:32:16+00:00"
+    },
+    {
+      "id": "aad0480f03307824",
+      "title": "Unexpected goal drift during use of an internal model",
+      "description": "https://www.reuters.com/business/openai-halts-ai-experiment-...",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-20T23:00:07+00:00"
+    },
+    {
+      "id": "a43559492a98676d",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "description": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-21T12:00:51+00:00"
+    },
+    {
+      "id": "d8fb209aed716d4b",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-20T17:05:00+00:00"
+    },
+    {
+      "id": "6533b85e72a4e380",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-21T01:00:00+00:00"
+    },
+    {
+      "id": "f6331991909ed7b8",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-21T00:28:22+00:00"
+    },
+    {
+      "id": "80b1f8fea3242c34",
+      "title": "We're optimistic about the new Spanish government",
+      "description": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-21T00:27:51+00:00"
+    },
+    {
+      "id": "95b3a96f2d456411",
+      "title": "Sage-Turing Agent: Agentic Proof Discovery and Formal Verification for Mathematical Research",
+      "description": "arXiv:2611.21299v3 Announce Type: replace Abstract: As large language models (LLMs) move beyond competition problems into frontier research, mathematics is entering an era of proof abundance, raising a central challenge: how can AI systems both discover rigorous proofs and certify them with machine-checkable guarantees?",
+      "url": "https://arxiv.org/abs/2611.21299",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-21T05:00:00+00:00"
+    },
+    {
+      "id": "31bed9d45d7a21d1",
+      "title": "AlphaResearch: A Self-Evolving Agentic Approach for Alpha Mining and Optimization",
+      "description": "arXiv:2612.30481v1 Announce Type: new Abstract: Automated alpha mining aims to extract predictive signals from noisy, nonstationary financial data. However, existing frameworks primarily focus on guiding factor search directions while struggling to systematically refine accumulated factor libraries or evolve the mining methodology itself.",
+      "url": "https://arxiv.org/abs/2612.30481",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-21T05:00:00+00:00"
+    },
+    {
+      "id": "dfd162fc113a2080",
+      "title": "Pakistan’s solar capacity to nearly double by 2035",
+      "description": "GlobalData finds that Pakistan’s rapid build out of distributed solar has pushed grid demand below 2021 levels, adding to financial challenges facing the power sector.",
+      "url": "https://www.pv-magazine.com/2026/12/21/pakistans-solar-capacity-to-nearly-double-by-2035",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-21T11:00:00+00:00"
+    },
+    {
+      "id": "ab3a6e616c6dce62",
+      "title": "MARCO: Multi-Agent Research-and-Coding for Algorithm Optimization using External Knowledge",
+      "description": "arXiv:2612.29655v1 Announce Type: cross Abstract: We propose MARCO, a methodology for multi-agent-driven algorithm optimization that explicitly separates the research phase (literature survey and design of proposal alternatives via the agent's web search and document reading tools) from the coding phase (implement, benchmark, and reason about the result).",
+      "url": "https://arxiv.org/abs/2612.29655",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-21T05:00:00+00:00"
+    }
+  ]
+}
