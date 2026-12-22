@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T11:56:25+00:00",
+  "stories": [
+    {
+      "id": "9f42eda887e6385c",
+      "title": "Solar, storage could strengthen Western Balkans’ energy security amid supply pressures",
+      "description": "Solar and battery storage could offer a route to greater energy security as winter electricity supply pressures across the Western Balkans expose the region's reliance on ageing coal plants and weather-dependent hydropower.",
+      "url": "https://www.pv-magazine.com/2026/12/22/solar-storage-could-strengthen-western-balkans-energy-security-amid-supply-pressures",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-22T09:15:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "30a1a9df9e11c3e3",
+      "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
+      "description": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam.",
+      "url": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-22T11:30:00+00:00"
+    },
+    {
+      "id": "4caad70aeebeb5e0",
+      "title": "AI in science: 5 existential questions, answered",
+      "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-22T10:00:00+00:00"
+    },
+    {
+      "id": "7b8f6bed15377215",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the model to write secure code.Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?Thanks!",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-22T07:21:28+00:00"
+    },
+    {
+      "id": "03c0ca85acbc4827",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-21T17:00:00+00:00"
+    },
+    {
+      "id": "ff29542ea10e2df1",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-21T21:41:00+00:00"
+    },
+    {
+      "id": "23b6d67c74e2bcae",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "description": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-22T02:55:57+00:00"
+    },
+    {
+      "id": "8ae9760aafa5f600",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-22T11:42:30+00:00"
+    },
+    {
+      "id": "e6b09a79cac3462a",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "description": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-21T08:45:11+00:00"
+    },
+    {
+      "id": "7732771a7324a39d",
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "description": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-21T04:01:18+00:00"
+    },
+    {
+      "id": "45253cba4f52ceda",
+      "title": "Spanish solar capture price reaches €121.11/MWh in November",
+      "description": "Spain's solar fleet captured an average price of €121.11 ($129.44)/MWh in November 2026, equivalent to 72% of the wholesale market average. Scheduled solar generation fell from 3.70 TWh to 3.15 TWh between the base and final operating programs, while non-integrable renewable energy reached 134.4 GWh.",
+      "url": "https://www.pv-magazine.com/2026/12/22/spanish-solar-capture-price-reaches-e121-11-mwh-in-november",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-22T10:45:00+00:00"
+    },
+    {
+      "id": "45200b9b0575fc2c",
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "description": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-20T12:30:54+00:00"
+    }
+  ]
+}
