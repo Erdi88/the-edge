@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T11:49:08+00:00",
+  "stories": [
+    {
+      "id": "da881f109b43f6b7",
+      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
+      "description": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection.",
+      "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-23T15:05:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "84448eb60ab02771",
+      "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
+      "description": "Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW.",
+      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-24T08:30:00+00:00"
+    },
+    {
+      "id": "85040f7b25602da6",
+      "title": "AI is giving people an extreme case of future shock",
+      "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-24T10:00:00+00:00"
+    },
+    {
+      "id": "e84ba3e047d66ca6",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "description": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-23T21:00:50+00:00"
+    },
+    {
+      "id": "2f70914771778267",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "description": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-23T19:27:01+00:00"
+    },
+    {
+      "id": "e6b031edacd42ec5",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-23T18:51:10+00:00"
+    },
+    {
+      "id": "99873f73add67b0b",
+      "title": "Foodbank welcomes Christmas vouchers to help families",
+      "description": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-24T06:13:23+00:00"
+    },
+    {
+      "id": "8b29a8cb9400fba0",
+      "title": "US and China agree to extend trade truce by six months",
+      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-24T04:50:47+00:00"
+    },
+    {
+      "id": "c01b975bbcf8f168",
+      "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+      "description": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-23T12:20:43+00:00"
+    },
+    {
+      "id": "13b4e53f40a2d385",
+      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+      "description": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-22T19:08:51+00:00"
+    },
+    {
+      "id": "c6e4a307f79ab6ae",
+      "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+      "description": "SunWize Power & Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business.",
+      "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-24T08:19:12+00:00"
+    },
+    {
+      "id": "576ea6697707df7b",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "description": "Without good prompts, AI writes too many words too quickly.",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-23T18:30:32+00:00"
+    }
+  ]
+}
