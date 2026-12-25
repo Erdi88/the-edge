@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T11:43:01+00:00",
+  "stories": [
+    {
+      "id": "55b3989233490bc6",
+      "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
+      "description": "Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance.",
+      "url": "https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-24T08:16:34+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "5e84a3a5964bec17",
+      "title": "Avalon revives 130 MW green hydrogen project in Spain",
+      "description": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS).",
+      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-24T10:30:00+00:00"
+    },
+    {
+      "id": "8c559124acce8f6a",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "description": "Feared China crackdown on rare earths could slow chip production globally.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-23T17:22:03+00:00"
+    },
+    {
+      "id": "fee685afe811fd49",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "description": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-23T16:01:07+00:00"
+    },
+    {
+      "id": "125c1291bcb99fb7",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-24T22:32:42+00:00"
+    },
+    {
+      "id": "ff5b40b3e41cf568",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "description": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-24T16:38:02+00:00"
+    },
+    {
+      "id": "d6aebc5c044464ec",
+      "title": "Council seeks to reassure people over bank details request",
+      "description": "Colchester City Council has been contacting about 15,000 households about banking details.",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-24T15:44:29+00:00"
+    },
+    {
+      "id": "22df9d878eef14e7",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-24T15:28:06+00:00"
+    },
+    {
+      "id": "b609873a1b2d13e8",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "description": "arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open question.",
+      "url": "https://arxiv.org/abs/2612.38051",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "1df7b24d86ed1562",
+      "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+      "description": "arXiv:2612.39205v1 Announce Type: cross Abstract: AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available. One criterion for delegating this review to a model is whether it agrees with a scientist as often as two independent reviews by that scientist agree with each other.",
+      "url": "https://arxiv.org/abs/2612.39205",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "40301f500514b9d9",
+      "title": "NOVA-AutoResearch: A Self-Evolving Swarm of AI Researchers for Open-Ended Optimization",
+      "description": "arXiv:2612.08441v2 Announce Type: replace Abstract: As AI systems evolve into tool-using agents, open-ended optimization can proceed through repeated intervention and reliable evaluation. Yet many existing systems remain workflow-centric, with predefined stages and roles, and follow a single lineage or rely on hand-designed exploration mechanisms.",
+      "url": "https://arxiv.org/abs/2612.08441",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "6bdafdd34727c719",
+      "title": "Swatten unveils 120 kWh C&I battery storage system",
+      "description": "Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh.",
+      "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-24T09:30:00+00:00"
+    }
+  ]
+}
