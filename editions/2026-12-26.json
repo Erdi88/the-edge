@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T11:12:25+00:00",
+  "stories": [
+    {
+      "id": "15c06058f956a185",
+      "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+      "description": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles.",
+      "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-24T08:28:53+00:00"
+    },
+    {
+      "id": "73401690554b2ede",
+      "title": "China retrofits coal plant with 480 MWh of molten salt storage",
+      "description": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid.",
+      "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2026-12-24T08:25:23+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "9c2d2e7cb62830ea",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "description": "https://www.space.com/space-exploration/international-space-...",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-25T18:32:19+00:00"
+    },
+    {
+      "id": "b684d3979cb35ff6",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-23T13:10:00+00:00"
+    },
+    {
+      "id": "b45f6d284ed2ea57",
+      "title": "A look back at the European unicorns of 2026",
+      "description": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-25T23:45:00+00:00"
+    },
+    {
+      "id": "b41328d61c54e820",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-25T23:25:29+00:00"
+    },
+    {
+      "id": "27c766ab67cc14cb",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "description": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-22T15:02:11+00:00"
+    },
+    {
+      "id": "6e48c1f1e40fa634",
+      "title": "China warns of global economic chaos over US chip law",
+      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-25T14:01:20+00:00"
+    },
+    {
+      "id": "26528c4c01103bf0",
+      "title": "The Price of Control: An Empirical Study of Programming Representations and Profiling for LLM-Driven GPU Kernel Optimization",
+      "description": "arXiv:2612.39995v1 Announce Type: cross Abstract: The efficiency of modern AI workloads depends on high-performance GPU kernels, yet writing them is hard: programmers must manage parallelism, the memory hierarchy, and hardware-specific instructions.",
+      "url": "https://arxiv.org/abs/2612.39995",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "52ba4f73db47dcc4",
+      "title": "Can a Discovery Improve the Next Improver?",
+      "description": "arXiv:2612.40618v1 Announce Type: new Abstract: A discovery can change what a learner knows. Can it also change how the next learner makes discoveries? We study what teaching gains can tell us about recursive self-improvement.",
+      "url": "https://arxiv.org/abs/2612.40618",
+      "source": "arXiv AI",
+      "category": "Science & Learning",
+      "published_at": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "14ec0f00bc1e8078",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "description": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-24T10:24:55+00:00"
+    },
+    {
+      "id": "6d6389fc029c22d6",
+      "title": "‘We came up with the recipe for the perfect solar panel in Ireland’",
+      "description": "Irish solar installer Activ8 Solar Energies has developed its own bifacial n-type TOPCon solar panel series, with power outputs of 450 W to 470 W and efficiencies of up to 23.5%. The company has secured production slots in China for the next two years.",
+      "url": "https://www.pv-magazine.com/2026/12/24/we-came-up-with-the-recipe-for-the-perfect-solar-panel-in-ireland",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-24T08:34:14+00:00"
+    }
+  ]
+}
