@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T13:34:09+00:00",
+  "stories": [
+    {
+      "id": "4b369ad3d5b296ac",
+      "title": "Chinese city approves 720 MW offshore solar project with 800 MWh of storage",
+      "description": "The project will supply renewable electricity directly to a chemical complex, covering more than one-third of its annual power demand. Construction is scheduled to begin in 2027, with annual electricity supply expected to reach nearly 1.2 TWh.",
+      "url": "https://www.pv-magazine.com/2026/12/28/chinas-tianjin-approves-720-mw-offshore-solar-project-with-800-mwh-of-storage",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-28T07:19:55+00:00"
+    },
+    {
+      "id": "77c4a4234d76a9fd",
+      "title": "Italian researchers develop algorithm to identify optimal members for solar energy communities",
+      "description": "Researchers at the University of Padua in Italy have developed an optimization algorithm to identify the ideal number and type of consumers for photovoltaic-powered renewable energy communities. In a 1 MW solar simulation, the model selected just five commercial and industrial consumers, achieving a 94% annual energy-sharing rate.",
+      "url": "https://www.pv-magazine.com/2026/12/28/italian-researchers-develop-algorithm-to-identify-optimal-members-for-solar-energy-communities",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "id": "ef8ec742d78d6dd3",
+      "title": "2026 was the year that AI changed security forever",
+      "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2026-12-28T13:00:38+00:00"
+    },
+    {
+      "id": "96de70943807ba4f",
+      "title": "This invisible light could make indoor air safer",
+      "description": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it.",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+      "source": "MIT Technology Review",
+      "category": "AI & Technology",
+      "published_at": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "id": "29ef582784311688",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "id": "2fcb514787470ca1",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-27T15:00:00+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6fe",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-28T13:10:17+00:00"
+    },
+    {
+      "id": "ec64a579361922cd",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "description": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Finance & Economics",
+      "published_at": "2026-12-28T12:07:00+00:00"
+    },
+    {
+      "id": "0badfc75fc9ae9fa",
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "description": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-26T04:28:36+00:00"
+    },
+    {
+      "id": "ad4b2a0c6d4d8117",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "description": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-27T16:03:59+00:00"
+    },
+    {
+      "id": "7893a9f17a6bd2b4",
+      "title": "US developer completes 1.3 GW Mammoth Solar complex",
+      "description": "Doral Renewables has completed its four-phase Mammoth Solar project in Indiana, with 1.3 GW of capacity generating enough electricity to power 250,000 homes and supporting agrivoltaics research led by Purdue University.",
+      "url": "https://www.pv-magazine.com/2026/12/28/us-developer-completes-1-3-gw-mammoth-solar-complex",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2026-12-28T12:00:00+00:00"
+    },
+    {
+      "id": "24ff3761a4f77da4",
+      "title": "I'm Exhausted",
+      "description": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change.",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "source": "Hacker News",
+      "category": "AI & Technology",
+      "published_at": "2026-12-28T07:38:47+00:00"
+    }
+  ]
+}
