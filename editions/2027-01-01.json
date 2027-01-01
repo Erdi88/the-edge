@@ -1,0 +1,115 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T13:03:33+00:00",
+  "stories": [
+    {
+      "id": "cf2c2f75d0e08baf",
+      "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+      "description": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gained momentum.",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands",
+      "source": "pv magazine",
+      "category": "Opportunities",
+      "published_at": "2027-01-01T11:45:00+00:00",
+      "original_category": "Energy & Power Markets"
+    },
+    {
+      "id": "dcbe3e625dc1ea5d",
+      "title": "Mexico selects 11 solar projects in second renewable energy tender",
+      "description": "The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for Jan.",
+      "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2027-01-01T10:00:00+00:00"
+    },
+    {
+      "id": "2e1d2af3602328b6",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "description": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2027-01-01T12:00:59+00:00"
+    },
+    {
+      "id": "2e2676f3fd0cbfac",
+      "title": "Strange prehistoric squid was the chunkiest of its kind",
+      "description": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+      "source": "Ars Technica",
+      "category": "AI & Technology",
+      "published_at": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "34c9f6034f0eee03",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "id": "1b8c5ced9b3e87c5",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "description": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2027-01-01T00:27:13+00:00"
+    },
+    {
+      "id": "15372f75db46864e",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "Finance & Economics",
+      "published_at": "2027-01-01T04:10:27+00:00"
+    },
+    {
+      "id": "80bc4c512f3bb8e8",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "description": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Finance & Economics",
+      "published_at": "2027-01-01T00:38:44+00:00"
+    },
+    {
+      "id": "666433106351d826",
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "description": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-31T10:27:35+00:00"
+    },
+    {
+      "id": "bcb59f8b315bb606",
+      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "description": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "source": "ScienceDaily",
+      "category": "Science & Learning",
+      "published_at": "2026-12-31T04:05:50+00:00"
+    },
+    {
+      "id": "dd357dcdf00e729e",
+      "title": "Chile grid restrictions could increase renewable curtailment by 20%",
+      "description": "New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS) operations, according to Aurora Energy Research.",
+      "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20",
+      "source": "pv magazine",
+      "category": "Energy & Power Markets",
+      "published_at": "2027-01-01T07:15:00+00:00"
+    },
+    {
+      "id": "f6cbd15ca35f112e",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "description": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster",
+      "source": "TechCrunch",
+      "category": "Business & Startups",
+      "published_at": "2026-12-31T16:10:00+00:00"
+    }
+  ]
+}
